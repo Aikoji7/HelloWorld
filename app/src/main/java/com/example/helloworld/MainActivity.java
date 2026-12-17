@@ -1,3 +1,5 @@
+package com.example.helloworld;
+
 import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
@@ -26,5 +28,8 @@ public class MainActivity extends AppCompatActivity {
         Button ChangeTextButton = findViewById(R.id.ChangeTextButton);
 
         ChangeTextButton.setOnClickListener(ClickedView -> MessageText.setText("Button clicked!"));
+
+        Button ChangeColorButton = findViewById(R.id.ChangeColorButton);
+        ChangeColorButton.setOnClickListener(ClickedView -> MessageText.setTextColor(Color.RED));
     }
 }
